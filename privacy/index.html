@@ -54,6 +54,7 @@
 
   <h2>World leaderboard (Google Firebase)</h2>
   <p>To show the world leaderboard, the game signs in to Google Firebase anonymously: Firebase gives the game a random ID, with no email, phone number or Google account. We store your leaderboard name, your best Classic, Time Rush and Daily Puzzle scores and the date, so other players can see the ranks. Each name can only be used by one player. Players under 13 (and anyone who hasn't answered the age question) only get ready-made names made from a word list, so no real names reach the leaderboard. Names that 13+ players type are checked for rude words and long numbers. Players under 13 never see names that other players typed: those show as a plain "Player" and a number. To remove your name and scores from the leaderboard, email us with your leaderboard name.</p>
+  <p>Any player can tap a name on the leaderboard to hide it for themselves, or to report it. A report stores only the reported name, which leaderboard it was on, the time and the reporter's random Firebase ID, so we can review the name and remove it if it breaks our rules. Reports are never shown to other players.</p>
 
   <h2>Game statistics (Google Firebase Analytics)</h2>
   <p>To find out which levels are too hard or too easy, the game sends simple game events to Google Firebase Analytics: for example "level 12 started", "level 12 won" or "a hint was used", along with basic device information (such as the device model, operating system version, country and an app-instance ID created by Firebase). These events contain no name, nickname, email or birth year. The advertising ID is never collected by Firebase Analytics in this game, and ad personalisation is switched off for this data. Google processes it under Google's privacy policy and keeps it for a limited time. We only look at totals, never at individual players.</p>
@@ -74,8 +75,11 @@
   <h2>In-app purchases (Google Play)</h2>
   <p>Optional purchases (such as coins, themes, buddies, the Burst Pass or removing ads) are processed by Google Play. For players under 13, a grown-up must answer a check before the Google Play payment screen opens. Purchases are processed under Google's terms and privacy policy. We only receive a confirmation that a purchase was made, so we can give you the item. We never receive your card or payment details.</p>
 
+  <h2>Crash reports (Google Firebase Crashlytics)</h2>
+  <p>If the game crashes or hits an error, a crash report is sent to Google Firebase Crashlytics so we can fix it. It contains technical details only: what went wrong in the game's code, which screen and game mode it happened in, the device model, operating system version and a Firebase installation ID. It never contains your name, nickname, email or birth year. Google processes it under Google's privacy policy and keeps it for a limited time (90 days).</p>
+
   <h2>Notifications</h2>
-  <p>If you allow it, the game can show reminders (for example, that your daily gift is ready). These are created on your device. You can turn them off in the game's settings or in Android settings.</p>
+  <p>If you say yes when the game asks, it can show a reminder at most once a day (for example, that your Daily Puzzle and daily gift are ready). Reminders are created on your device and are never sent to players under 13. You can turn them off in the game's settings or in Android settings.</p>
 
   <h2>Children</h2>
   <p>Grid Burst is designed for both children and adults and follows Google Play's Families policies. For players under 13 we do not collect personal information: game statistics (above) contain no personal information, and there are no accounts, no chat, no personalised ads, no advertising ID and no Google Play Games sign-in. The only thing other players can see is a ready-made leaderboard name (made from a word list, never typed) and best scores. All other progress stays on the device. Parents can delete everything by clearing the app's data or uninstalling the game, and can contact us with any question.</p>
